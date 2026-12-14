@@ -1,0 +1,7 @@
+{
+  "name": "mcp-from-scratch",
+  "description": "MCP at the protocol level: JSON-RPC over stdio, no SDK",
+  "version": "0.1.0",
+  "author": { "name": "Prajwal Sinha" },
+  "skills": ["./skills/mcp-from-scratch"]
+}
