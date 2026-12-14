@@ -1,0 +1,11 @@
+{
+  "name": "mcp-from-scratch",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "mcp-from-scratch",
+      "source": "./",
+      "description": "Build and debug MCP servers without the SDK"
+    }
+  ]
+}
